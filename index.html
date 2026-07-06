@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Belle Montessori — Factoria, Bellevue, WA</title>
+  <link rel="icon" type="image/png" href="logo_raw.png">
+  <link rel="apple-touch-icon" href="logo_raw.png">
+  <meta name="description" content="A warm, traditional Montessori environment for infants, toddlers, and preschoolers in Factoria, Bellevue, WA. Enrolling now. Founded 2011.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="La Belle Montessori">
+  <meta property="og:title" content="La Belle Montessori — Factoria, Bellevue, WA">
+  <meta property="og:description" content="A warm Montessori environment for infants, toddlers, and preschoolers in Factoria, Bellevue, WA. Enrolling now.">
+  <meta property="og:url" content="https://www.labellemontessori.com/">
+  <meta property="og:image" content="https://www.labellemontessori.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="La Belle Montessori — Factoria, Bellevue, WA">
+  <meta name="twitter:description" content="A warm Montessori environment for infants, toddlers, and preschoolers in Factoria, Bellevue, WA. Enrolling now.">
+  <link rel="canonical" href="https://www.labellemontessori.com/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["Preschool", "ChildCare"],
+    "name": "La Belle Montessori",
+    "description": "AMI-certified Montessori environment for infants, toddlers, and preschoolers in Factoria, Bellevue, WA. Serving families since 2011.",
+    "url": "https://www.labellemontessori.com/",
+    "telephone": "+14256526597",
+    "email": "labellemontessori@live.com",
+    "foundingDate": "2011",
+    "logo": "https://www.labellemontessori.com/logo_raw.png",
+    "image": "https://www.labellemontessori.com/og-cover.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "4544 130th Pl SE",
+      "addressLocality": "Bellevue",
+      "addressRegion": "WA",
+      "postalCode": "98006",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 47.563902,
+      "longitude": -122.166358
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "07:00",
+        "closes": "17:00"
+      }
+    ],
+    "areaServed": {
+      "@type": "City",
+      "name": "Bellevue"
+    },
+    "priceRange": "$$"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ---- HOME-SPECIFIC ---- */
+    .hero {
+      background: linear-gradient(140deg, #2C3A2E 0%, #3D5240 50%, #2C3A2E 100%);
+      min-height: 100svh;
+      display: flex; align-items: center;
+      position: relative; overflow: hidden;
+      padding-top: 76px;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='40' cy='40' r='2' fill='white' fill-opacity='0.03'/%3E%3C/svg%3E");
+    }
+    .hero::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(circle at 65% 35%, rgba(196,154,10,0.07) 0%, transparent 55%);
+    }
+    .hero-inner {
+      max-width: 1280px; margin: 0 auto;
+      padding: 64px 24px 120px;
+      width: 100%;
+      display: grid; gap: 56px; align-items: center;
+      position: relative; z-index: 1;
+    }
+    @media (min-width: 1024px) { .hero-inner { grid-template-columns: 1fr 1fr; } }
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 100px; padding: 6px 16px;
+      color: rgba(255,255,255,0.75); font-size: 0.85rem; font-weight: 700;
+      letter-spacing: 0.06em; text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    .hero-eyebrow span { width: 8px; height: 8px; background: var(--gold); border-radius: 50%; }
+    .hero h1 {
+      font-size: clamp(3rem, 6vw, 5rem);
+      color: #fff; font-weight: 600;
+      line-height: 1.08; margin-bottom: 24px;
+    }
+    .hero h1 .accent { color: var(--gold-mid); }
+    .hero-sub {
+      color: rgba(255,255,255,0.72);
+      font-size: 1.15rem; line-height: 1.75;
+      max-width: 440px; margin-bottom: 36px;
+    }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 40px; }
+    .hero-trust {
+      display: flex; flex-wrap: wrap; gap: 20px;
+      border-top: 1px solid rgba(255,255,255,0.12);
+      padding-top: 28px;
+    }
+    .hero-trust-item {
+      display: flex; align-items: center; gap: 8px;
+      color: rgba(255,255,255,0.68); font-size: 0.875rem; font-weight: 600;
+    }
+    /* hero visual */
+    .hero-visual { display: none; }
+    @media (min-width: 1024px) { .hero-visual { display: flex; align-items: center; justify-content: center; } }
+    .hero-visual-inner { position: relative; }
+    .hero-photo-frame {
+      width: 340px; height: 420px;
+      border-radius: 28px; overflow: hidden;
+      background: linear-gradient(145deg, #3D5240, #2C3A2E);
+      display: flex; align-items: center; justify-content: center;
+      color: rgba(255,255,255,0.2);
+      box-shadow: 0 32px 72px rgba(0,0,0,0.4), 0 0 0 1px rgba(196,154,10,0.12);
+      flex-direction: column; gap: 12px;
+      font-size: 0.8rem;
+    }
+    .hero-float-card {
+      position: absolute;
+      background: #fff; border-radius: 18px;
+      padding: 14px 18px; box-shadow: 0 12px 32px rgba(0,0,0,0.18);
+      display: flex; align-items: center; gap: 12px;
+      white-space: nowrap;
+    }
+    .hero-float-card-icon {
+      width: 44px; height: 44px; border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .hero-float-card-icon.gold-bg { background: var(--gold-50); }
+    .hero-float-card-icon.blush-bg { background: var(--blush-50); }
+    .hfc-title { font-family: 'Fredoka', sans-serif; font-size: 1.1rem; color: var(--ink); font-weight: 600; }
+    .hfc-sub { font-size: 0.78rem; color: var(--ink-muted); }
+    .hero-circle-outline {
+      position: absolute; bottom: -16px; right: 12px;
+      width: 88px; height: 88px; border-radius: 50%;
+      border: 3px solid rgba(196,154,10,0.4);
+    }
+    .hero-circle-fill {
+      position: absolute; top: 12px; left: -16px;
+      width: 40px; height: 40px; border-radius: 50%;
+      background: var(--gold); opacity: 0.55;
+    }
+    /* wave */
+    .hero-wave { position: absolute; bottom: -1px; left: 0; right: 0; z-index: 2; line-height: 0; }
+    .hero-wave svg { display: block; }
+    .section-wave { line-height: 0; overflow: hidden; margin-bottom: -2px; }
+    .stats-bar { margin-top: -2px; }
+
+    /* stats */
+    .stats-bar { padding: 56px 24px; background: var(--cream); }
+    .stats-grid {
+      max-width: 900px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;
+    }
+    @media (min-width: 768px) { .stats-grid { grid-template-columns: repeat(4, 1fr); } }
+    .stat-card {
+      background: #fff; border-radius: 20px; padding: 28px 20px;
+      text-align: center;
+      border: 1px solid var(--border-light);
+      box-shadow: 0 2px 12px rgba(26,22,18,0.04);
+      transition: transform 0.2s;
+    }
+    .stat-card:hover { transform: translateY(-3px); }
+
+    /* about preview */
+    .about-preview { padding: 96px 24px; background: var(--cream); }
+    .about-inner { max-width: 1280px; margin: 0 auto; }
+
+    /* programs */
+    .programs-section { padding: 96px 24px; background: var(--gold-50); }
+    .programs-inner { max-width: 1280px; margin: 0 auto; }
+    .programs-grid {
+      display: grid; gap: 28px;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 768px) { .programs-grid { grid-template-columns: repeat(3, 1fr); } }
+    .program-card-featured { box-shadow: 0 0 0 2px var(--ink), 0 16px 40px rgba(26,22,18,0.15) !important; }
+
+    /* features */
+    .features-section { padding: 96px 24px; background: var(--cream); }
+    .features-inner { max-width: 1280px; margin: 0 auto; }
+    .features-grid {
+      display: grid; gap: 24px;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 640px) { .features-grid { grid-template-columns: repeat(2, 1fr); } }
+    .feature-box {
+      background: #fff; border-radius: 20px; padding: 28px;
+      border: 1px solid var(--border-light);
+    }
+    .visual-mosaic {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px;
+      position: relative;
+    }
+    .mosaic-cell {
+      border-radius: 18px; overflow: hidden;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .mosaic-cell:nth-child(2) { margin-top: 28px; }
+    .mosaic-cell:nth-child(4) { margin-top: -28px; }
+    .mosaic-aspect { padding-top: 100%; position: relative; width: 100%; }
+    .mosaic-inner {
+      position: absolute; inset: 0;
+      display: flex; align-items: center; justify-content: center;
+      color: rgba(255,255,255,0.18);
+    }
+    .mosaic-overlay {
+      position: absolute; inset: 0;
+      display: flex; align-items: center; justify-content: center;
+      z-index: 2;
+    }
+    .mosaic-center-card {
+      background: #fff; border-radius: 16px;
+      padding: 18px 22px; text-align: center;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.14);
+    }
+    .mosaic-center-card .num {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 2.4rem; color: var(--gold); font-weight: 600;
+      line-height: 1;
+    }
+    .mosaic-center-card .label { color: var(--ink-muted); font-size: 0.8rem; font-weight: 600; }
+
+    /* CTA */
+    .cta-section {
+      padding: 96px 24px;
+      background: linear-gradient(180deg, #2C3A2E 0%, #3D5240 50%, #2C3A2E 100%);
+      text-align: center; position: relative; overflow: hidden;
+    }
+    .cta-section::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse 720px 380px at 50% 45%, rgba(196,154,10,0.07) 0%, transparent 70%);
+    }
+    .cta-inner { max-width: 700px; margin: 0 auto; position: relative; }
+    .cta-section h2 { font-size: clamp(2rem, 4vw, 3rem); color: #fff; margin-bottom: 16px; }
+    .cta-section p { color: rgba(255,255,255,0.72); font-size: 1.1rem; line-height: 1.7; margin-bottom: 40px; }
+    .cta-btns { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+
+    /* ---- MOBILE ---- */
+    @media (max-width: 1023px) {
+      .hero-inner { padding-bottom: 96px; }
+    }
+    @media (max-width: 767px) {
+      .about-preview  { padding: 56px 20px; }
+      .programs-section { padding: 56px 20px; }
+      .features-section { padding: 56px 20px; }
+      .cta-section    { padding: 56px 20px; }
+      .stats-bar      { padding: 36px 20px; }
+      .visual-mosaic  { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="La Belle Montessori home">
+      <img src="logo_raw.png" class="nav-logo-img" alt="La Belle Montessori">
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="admissions.html">Admissions</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="admissions.html" class="btn-tour" aria-label="Schedule a tour">Schedule a Tour</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" role="menu">
+    <a href="index.html" role="menuitem">Home</a>
+    <a href="about.html" role="menuitem">About</a>
+    <a href="programs.html" role="menuitem">Programs</a>
+    <a href="admissions.html" role="menuitem">Admissions</a>
+    <a href="contact.html" role="menuitem">Contact</a>
+    <a href="admissions.html" style="margin-top:8px;display:inline-flex;" class="btn-primary" role="menuitem">Schedule a Tour</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" aria-label="Welcome to La Belle Montessori">
+  <div class="deco-circle" style="width:360px;height:360px;border:2px solid rgba(255,255,255,0.05);top:-80px;right:-60px;"></div>
+  <div class="deco-circle" style="width:200px;height:200px;background:var(--gold);opacity:0.05;bottom:100px;left:-40px;"></div>
+
+  <div class="hero-inner">
+    <!-- Text -->
+    <div>
+      <div class="hero-eyebrow">
+        <span aria-hidden="true"></span>
+        Serving Factoria · Bellevue since 2011
+      </div>
+      <h1>
+        Where Little<br>
+        <span class="accent">Minds</span><br>
+        Bloom.
+      </h1>
+      <p class="hero-sub">
+        A Montessori home childcare for infants, toddlers, and preschoolers in Factoria, Bellevue — where every child learns at their own pace.
+      </p>
+      <div class="hero-ctas">
+        <a href="admissions.html" class="btn-primary">
+          Schedule a Tour
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="programs.html" class="btn-outline-white">Explore Programs</a>
+      </div>
+      <div class="hero-trust" role="list">
+        <div class="hero-trust-item" role="listitem">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="var(--gold)" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          AMI Certified Director
+        </div>
+        <div class="hero-trust-item" role="listitem">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--gold-mid)" stroke-width="2" aria-hidden="true"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          DCYF Licensed
+        </div>
+        <div class="hero-trust-item" role="listitem">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--gold-mid)" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/></svg>
+          Home-Based · Family-Centered
+        </div>
+      </div>
+    </div>
+
+    <!-- Visual -->
+    <div class="hero-visual" aria-hidden="true">
+      <div class="hero-visual-inner">
+        <div class="hero-photo-frame">
+          <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="rgba(196,154,10,0.4)" stroke-width="0.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+          <p style="color:rgba(196,154,10,0.4);font-size:0.75rem;">School photo here</p>
+        </div>
+        <!-- Float cards -->
+        <div class="hero-float-card" style="bottom:-24px;left:-52px;">
+          <div class="hero-float-card-icon gold-bg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C49A0A" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <div>
+            <div class="hfc-title">3 Programs</div>
+            <div class="hfc-sub">Infant · Toddler · Primary</div>
+          </div>
+        </div>
+        <div class="hero-float-card" style="top:-20px;right:-40px;">
+          <div class="hero-float-card-icon blush-bg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D68CA6" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <div class="hfc-title">Since 2011</div>
+            <div class="hfc-sub">15+ Years Trusted</div>
+          </div>
+        </div>
+        <div class="hero-circle-outline"></div>
+        <div class="hero-circle-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wave -->
+  <div class="hero-wave">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" preserveAspectRatio="none" width="100%" height="80" fill="#FFFDF7" aria-hidden="true">
+      <path d="M0,40 C180,80 360,0 540,40 C720,80 900,0 1080,40 C1260,80 1380,20 1440,40 L1440,80 L0,80 Z"/>
+    </svg>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<section class="stats-bar" aria-label="School highlights">
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-number">15+</div>
+      <div class="stat-label">Years of Excellence</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number">3</div>
+      <div class="stat-label">Montessori Programs</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number">10</div>
+      <div class="stat-label">Hours Daily Care</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number accent">AMI</div>
+      <div class="stat-label">Certified Director</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT PREVIEW -->
+<section class="about-preview has-blob blob-gold">
+  <div class="about-inner">
+    <div class="col-2" style="gap:80px;">
+      <!-- Image -->
+      <div style="position:relative;" aria-hidden="true">
+        <div class="img-placeholder" style="aspect-ratio:1/1;max-width:500px;">
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+          <p>Director / classroom photo</p>
+        </div>
+        <div style="position:absolute;width:120px;height:120px;border-radius:50%;background:var(--blush-100);bottom:-20px;right:-16px;z-index:-1;"></div>
+        <div style="position:absolute;width:80px;height:80px;border-radius:50%;background:var(--gold-100);top:-16px;left:-12px;z-index:-1;"></div>
+        <!-- Credential card -->
+        <div class="floating-badge" style="position:absolute;bottom:32px;right:-16px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 10px 32px rgba(0,0,0,0.1);display:flex;align-items:center;gap:12px;">
+          <div style="width:40px;height:40px;background:var(--gold-50);border-radius:10px;display:flex;align-items:center;justify-content:center;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C49A0A" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
+          <div>
+            <div style="font-family:Fredoka,sans-serif;color:var(--ink);font-size:0.95rem;font-weight:600;">AMI Montessori</div>
+            <div style="color:var(--ink-muted);font-size:0.78rem;">23+ Years Experience</div>
+          </div>
+        </div>
+      </div>
+      <!-- Text -->
+      <div>
+        <p class="eyebrow">Our Story</p>
+        <h2 class="section-title mb-6">
+          <span class="title-underline">Serving Families<br>Since 2011</span>
+        </h2>
+        <p class="section-sub mb-6">
+          Founded in 2011 by Ruvini Kushani Tennekoon, La Belle Montessori has served families in Factoria and greater Bellevue for over 15 years. Our director brings 23+ years of experience with children across Sri Lanka, Oregon, and Washington.
+        </p>
+        <p style="color:var(--ink-muted);line-height:1.75;margin-bottom:32px;">
+          We believe every child, given the right environment, will thrive — and that a solid foundation in the early years makes all the difference.
+        </p>
+        <ul class="check-list mb-8">
+          <li>AMI Montessori certified + Diploma in Child Psychology</li>
+          <li>Personalized curriculum that advances at each child's unique pace</li>
+          <li>Nutritious meals provided through Seattle's Child Care Nutrition Program</li>
+          <li>Monthly fire drills, background-checked staff, DCYF licensed</li>
+        </ul>
+        <a href="about.html" class="btn-primary-dark">
+          Meet Our Director
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="section-wave" aria-hidden="true" style="background:var(--cream);">
+  <svg viewBox="0 0 1440 64" preserveAspectRatio="none" width="100%" height="64" fill="#FBF8EC">
+    <path d="M0,32 C240,64 480,0 720,32 C960,64 1200,0 1440,32 L1440,64 L0,64 Z"/>
+  </svg>
+</div>
+
+<!-- PROGRAMS PREVIEW -->
+<section class="programs-section has-blob blob-blush" aria-labelledby="programs-heading">
+  <div class="programs-inner">
+    <div class="text-center mb-12">
+      <p class="eyebrow">Our Programs</p>
+      <h2 class="section-title" id="programs-heading">
+        <span class="title-underline title-underline-center">Programs for Every Stage of Growth</span>
+      </h2>
+      <p class="section-sub mt-8" style="max-width:520px;margin-left:auto;margin-right:auto;">
+        Each program meets children where they are and builds on what they're ready for.
+      </p>
+    </div>
+
+    <div class="programs-grid">
+      <!-- Infant -->
+      <article class="program-card">
+        <div class="program-card-img" style="background:linear-gradient(135deg,var(--gold-50),var(--gold-100));">
+          <svg width="72" height="72" viewBox="0 0 72 72" fill="none" aria-hidden="true">
+            <circle cx="36" cy="24" r="12" fill="#C49A0A" opacity="0.55"/>
+            <path d="M18 56c0-9.9 8.1-18 18-18s18 8.1 18 18" stroke="#C49A0A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="program-card-body">
+          <div class="age-badge">2 months – 2 years</div>
+          <h3>Infant Program</h3>
+          <p>Responsive caregiving for babies, built around natural rhythms and sensory development.</p>
+          <a href="programs.html#infant" class="card-link" aria-label="Learn more about the Infant Program">
+            Learn More
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Toddler (featured) -->
+      <article class="program-card program-card-featured" style="position:relative;">
+        <div style="position:absolute;top:14px;right:14px;background:var(--gold);color:var(--ink);font-size:0.75rem;font-weight:700;padding:4px 12px;border-radius:100px;z-index:2;">Most Popular</div>
+        <div class="program-card-img" style="background:linear-gradient(135deg,#2C3A2E,#3D5240);">
+          <svg width="72" height="72" viewBox="0 0 72 72" fill="none" aria-hidden="true">
+            <circle cx="36" cy="22" r="11" fill="rgba(196,154,10,0.7)"/>
+            <path d="M20 54c0-8.8 7.2-16 16-16s16 7.2 16 16" stroke="rgba(196,154,10,0.6)" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+            <circle cx="25" cy="42" r="4" fill="var(--blush)" opacity="0.6"/>
+            <circle cx="47" cy="42" r="4" fill="var(--blush)" opacity="0.6"/>
+          </svg>
+        </div>
+        <div class="program-card-body">
+          <div class="age-badge">18 months – 3 years</div>
+          <h3>Toddler Program</h3>
+          <p>Supporting independence, language, and social development through Montessori activities and outdoor play.</p>
+          <a href="programs.html#toddler" class="card-link" aria-label="Learn more about the Toddler Program">
+            Learn More
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Primary -->
+      <article class="program-card">
+        <div class="program-card-img" style="background:linear-gradient(135deg,var(--blush-50),var(--blush-100));">
+          <svg width="72" height="72" viewBox="0 0 72 72" fill="none" aria-hidden="true">
+            <circle cx="36" cy="20" r="10" fill="var(--blush)" opacity="0.6"/>
+            <path d="M18 50c0-9.9 8.1-18 18-18s18 8.1 18 18" stroke="var(--blush)" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+            <rect x="30" y="52" width="12" height="8" rx="2" fill="var(--blush)" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="program-card-body">
+          <div class="age-badge">3 – 6 years</div>
+          <h3>Primary Program</h3>
+          <p>The heart of Montessori — children build literacy, math, and practical life skills through self-directed work.</p>
+          <a href="programs.html#primary" class="card-link" aria-label="Learn more about the Primary Program">
+            Learn More
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <div class="text-center mt-12">
+      <a href="programs.html" class="btn-primary-dark">View All Programs &amp; Tuition</a>
+    </div>
+  </div>
+</section>
+<div class="section-wave" aria-hidden="true" style="background:#FBF8EC;">
+  <svg viewBox="0 0 1440 64" preserveAspectRatio="none" width="100%" height="64" fill="#FFFDF7">
+    <path d="M0,48 C180,16 360,64 540,32 C720,0 900,56 1080,24 C1260,0 1380,48 1440,32 L1440,64 L0,64 Z"/>
+  </svg>
+</div>
+
+<!-- WHY CHOOSE US -->
+<section class="features-section has-blob blob-sage blob-duo" aria-labelledby="features-heading">
+  <div class="features-inner">
+    <div class="col-2" style="gap:72px;">
+      <!-- Text -->
+      <div>
+        <p class="eyebrow">Why Choose Us</p>
+        <h2 class="section-title mb-6" id="features-heading">
+          <span class="title-underline">The La Belle<br>Difference</span>
+        </h2>
+        <p class="section-sub mb-10">
+          We believe every child deserves an environment where they feel safe and free to grow at their own pace.
+        </p>
+        <div class="features-grid">
+          <div class="feature-box">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C49A0A" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 style="font-family:Fredoka,sans-serif;font-size:1.1rem;color:var(--ink);margin-bottom:6px;">Safe &amp; Licensed</h3>
+            <p style="color:var(--ink-muted);font-size:0.9rem;line-height:1.6;">DCYF licensed, background-checked staff, monthly drills, and a confidential child-first environment.</p>
+          </div>
+          <div class="feature-box">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C49A0A" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <h3 style="font-family:Fredoka,sans-serif;font-size:1.1rem;color:var(--ink);margin-bottom:6px;">Authentic Montessori</h3>
+            <p style="color:var(--ink-muted);font-size:0.9rem;line-height:1.6;">Grounded in Dr. Maria Montessori's proven method with AMI-certified leadership and a prepared environment.</p>
+          </div>
+          <div class="feature-box">
+            <div class="feature-icon blush-bg" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D68CA6" stroke-width="2"><path d="M3 3h18v7H3zM8 10v11M16 10v11"/></svg>
+            </div>
+            <h3 style="font-family:Fredoka,sans-serif;font-size:1.1rem;color:var(--ink);margin-bottom:6px;">Nutritious Meals</h3>
+            <p style="color:var(--ink-muted);font-size:0.9rem;line-height:1.6;">Breakfast, lunch, and afternoon snack provided daily through the City of Seattle's Child Care Nutrition Program.</p>
+          </div>
+          <div class="feature-box">
+            <div class="feature-icon blush-bg" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D68CA6" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <h3 style="font-family:Fredoka,sans-serif;font-size:1.1rem;color:var(--ink);margin-bottom:6px;">Small Class Sizes</h3>
+            <p style="color:var(--ink-muted);font-size:0.9rem;line-height:1.6;">DCYF-compliant ratios ensure every child receives meaningful one-on-one time with a caring teacher each day.</p>
+          </div>
+        </div>
+      </div>
+      <!-- Mosaic visual -->
+      <div class="visual-mosaic" aria-hidden="true">
+        <div class="mosaic-cell" style="background:linear-gradient(135deg,var(--gold-50),var(--gold-100));">
+          <div class="mosaic-aspect">
+            <div class="mosaic-inner" style="color:rgba(196,154,10,0.25);"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>
+          </div>
+        </div>
+        <div class="mosaic-cell" style="background:linear-gradient(135deg,var(--blush-50),var(--blush-100));">
+          <div class="mosaic-aspect">
+            <div class="mosaic-inner" style="color:rgba(214,140,166,0.3);"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>
+          </div>
+        </div>
+        <div class="mosaic-cell" style="background:linear-gradient(135deg,#2C3A2E,#3D5240);">
+          <div class="mosaic-aspect">
+            <div class="mosaic-inner"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="rgba(196,154,10,0.4)" stroke-width="0.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>
+          </div>
+        </div>
+        <div class="mosaic-cell" style="background:linear-gradient(135deg,#3D5240,#2C3A2E);">
+          <div class="mosaic-aspect">
+            <div class="mosaic-inner"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="rgba(214,140,166,0.35)" stroke-width="0.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>
+          </div>
+        </div>
+        <div class="mosaic-overlay" style="inset:0;position:absolute;">
+          <div class="mosaic-center-card">
+            <div class="num">100%</div>
+            <div class="label">Child-focused<br>learning</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="section-wave" aria-hidden="true" style="background:var(--cream);">
+  <svg viewBox="0 0 1440 64" preserveAspectRatio="none" width="100%" height="64" fill="#2C3A2E">
+    <path d="M0,20 C240,60 480,0 720,36 C960,64 1200,10 1440,40 L1440,64 L0,64 Z"/>
+  </svg>
+</div>
+
+<!-- CTA -->
+<section class="cta-section" aria-labelledby="cta-heading">
+  <div class="deco-circle" style="width:400px;height:400px;border:2px solid rgba(255,255,255,0.06);right:-100px;top:-100px;" aria-hidden="true"></div>
+  <div class="deco-circle" style="width:200px;height:200px;background:var(--gold);opacity:0.06;left:-40px;bottom:-20px;" aria-hidden="true"></div>
+  <div class="cta-inner">
+    <h2 id="cta-heading">Ready to visit<br>La Belle?</h2>
+    <p>Schedule a tour and see the school firsthand — no pressure, just a chance to meet us and ask your questions.</p>
+    <div class="cta-btns">
+      <a href="admissions.html#tour" class="btn-primary">
+        Schedule a Tour
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="tel:4256526597" class="btn-outline-white">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.06 6.06l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        (425) 652-6597
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <!-- Brand -->
+      <div class="footer-brand">
+        <a href="index.html" aria-label="La Belle Montessori home">
+          <img src="logo_raw.png" class="footer-logo-img" alt="La Belle Montessori">
+        </a>
+        <p>A Montessori home childcare in Factoria, Bellevue, serving families since 2011.</p>
+        <div class="footer-contact-item" style="margin-top:20px;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>4544 130th Pl SE, Bellevue, WA 98006</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.06 6.06l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          <a href="tel:4256526597">(425) 652-6597</a>
+        </div>
+        <div class="footer-contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <a href="mailto:labellemontessori@live.com">labellemontessori@live.com</a>
+        </div>
+        <div class="footer-contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+          <span>Mon–Fri &nbsp;7:00 AM – 5:00 PM</span>
+        </div>
+      </div>
+      <!-- Nav -->
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <!-- Programs -->
+      <div class="footer-col">
+        <h4>Programs</h4>
+        <ul>
+          <li><a href="programs.html#infant">Infant (6wk–2yr)</a></li>
+          <li><a href="programs.html#toddler">Toddler (18mo–3yr)</a></li>
+          <li><a href="programs.html#primary">Primary (3–6yr)</a></li>
+          <li><a href="programs.html#schedule">Daily Schedule</a></li>
+          <li><a href="admissions.html#tuition">Tuition Rates</a></li>
+        </ul>
+      </div>
+      <!-- Info -->
+      <div class="footer-col">
+        <h4>Information</h4>
+        <ul>
+          <li><a href="about.html#philosophy">Montessori Method</a></li>
+          <li><a href="about.html#curriculum">Curriculum</a></li>
+          <li><a href="admissions.html#enroll">How to Enroll</a></li>
+          <li><a href="admissions.html#tour">Schedule a Tour</a></li>
+          <li><a href="contact.html">Get Directions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 La Belle Montessori. All rights reserved.</p>
+      <p>Licensed by Washington State DCYF &nbsp;·&nbsp; Factoria, Bellevue, WA</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobile-menu');
+  hamburger.addEventListener('click', () => {
+    const open = mobileMenu.classList.toggle('open');
+    hamburger.classList.toggle('open', open);
+    hamburger.setAttribute('aria-expanded', open);
+  });
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 20);
+  }, { passive: true });
+  (function() {
+    if (!('IntersectionObserver' in window)) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var obs = new IntersectionObserver(function(entries) {
+      entries.forEach(function(e) {
+        if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -24px 0px' });
+    document.querySelectorAll('.stat-card,.program-card,.curriculum-card,.value-card,.doc-card,.feature-box,.contact-card,.faq-item,.step-item,.tuition-card,.info-card').forEach(function(el) {
+      if (el.getBoundingClientRect().top < window.innerHeight + 80) return;
+      el.classList.add('js-reveal');
+      obs.observe(el);
+    });
+  })();
+</script>
+</body>
+</html>

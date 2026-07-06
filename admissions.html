@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admissions — La Belle Montessori</title>
+  <link rel="icon" type="image/png" href="logo_raw.png">
+  <link rel="apple-touch-icon" href="logo_raw.png">
+  <meta name="description" content="Enroll your child at La Belle Montessori in Factoria, Bellevue. Schedule a tour, learn about our enrollment process, and view required documents.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="La Belle Montessori">
+  <meta property="og:title" content="Admissions — La Belle Montessori">
+  <meta property="og:description" content="Enroll your child at La Belle Montessori in Factoria, Bellevue. Schedule a tour, learn about our enrollment process, and view required documents.">
+  <meta property="og:url" content="https://www.labellemontessori.com/admissions.html">
+  <meta property="og:image" content="https://www.labellemontessori.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Admissions — La Belle Montessori">
+  <meta name="twitter:description" content="Enroll your child at La Belle Montessori in Factoria, Bellevue. Schedule a tour, learn about our enrollment process, and view required documents.">
+  <link rel="canonical" href="https://www.labellemontessori.com/admissions.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .enroll-section { padding: 96px 24px; background: var(--cream); }
+    .enroll-inner { max-width: 1280px; margin: 0 auto; }
+
+    .steps-list { display: flex; flex-direction: column; gap: 0; }
+    .step-item {
+      display: flex; gap: 24px; align-items: flex-start;
+      padding-bottom: 40px; position: relative;
+    }
+    .step-item:not(:last-child)::after {
+      content: ''; position: absolute; left: 26px; top: 52px;
+      width: 2px; height: calc(100% - 52px);
+      background: var(--border-light);
+    }
+    .step-content { padding-top: 10px; }
+    .step-content h3 { font-family: 'Fredoka', sans-serif; font-size: 1.25rem; color: var(--ink); margin-bottom: 6px; }
+    .step-content p { color: var(--ink-muted); font-size: 0.925rem; line-height: 1.7; }
+
+    .docs-section { padding: 96px 24px; background: var(--gold-50); }
+    .docs-inner { max-width: 1280px; margin: 0 auto; }
+    .docs-grid { display: grid; gap: 16px; }
+    @media (min-width: 640px) { .docs-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1024px) { .docs-grid { grid-template-columns: repeat(3, 1fr); } }
+    .doc-card {
+      background: #fff; border-radius: 16px; padding: 22px;
+      border: 1px solid var(--border-light);
+      display: flex; align-items: flex-start; gap: 14px;
+      transition: box-shadow 0.2s;
+    }
+    .doc-card:hover { box-shadow: 0 4px 16px rgba(26,22,18,0.08); }
+    .doc-icon {
+      width: 40px; height: 40px; border-radius: 10px;
+      background: var(--gold-50);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .doc-card h3 { font-family: 'Fredoka', sans-serif; font-size: 1rem; color: var(--ink); margin-bottom: 3px; }
+    .doc-card p { font-size: 0.82rem; color: var(--ink-muted); line-height: 1.5; }
+
+    .tour-section { padding: 96px 24px; background: var(--cream); }
+    .tour-inner { max-width: 1280px; margin: 0 auto; }
+    .tour-form-wrap {
+      background: #fff; border-radius: 28px; padding: 48px;
+      border: 1px solid var(--border-light);
+      box-shadow: 0 4px 32px rgba(26,22,18,0.05);
+      max-width: 680px;
+    }
+    .form-row { display: grid; gap: 20px; }
+    @media (min-width: 640px) { .form-row.two-col { grid-template-columns: repeat(2, 1fr); } }
+    .form-success {
+      display: none;
+      background: var(--gold-50); border-radius: 16px;
+      padding: 28px; text-align: center;
+      border: 1px solid var(--gold-100);
+    }
+    .form-success.visible { display: block; }
+    .submit-btn {
+      width: 100%; padding: 16px;
+      background: var(--ink); color: #fff;
+      font-family: 'Nunito', sans-serif; font-weight: 700;
+      font-size: 1.05rem; border: none; border-radius: 12px;
+      cursor: pointer; transition: background 0.2s, transform 0.15s;
+      display: flex; align-items: center; justify-content: center; gap: 8px;
+    }
+    .submit-btn:hover { background: var(--gold); color: var(--ink); transform: translateY(-1px); }
+    .submit-btn:disabled { background: var(--ink-light); transform: none; cursor: not-allowed; }
+
+    .info-card {
+      background: #2C3A2E; border-radius: 24px; padding: 36px;
+      color: rgba(255,255,255,0.8);
+      border: 1px solid rgba(196,154,10,0.1);
+    }
+    .info-card h3 { font-family: 'Fredoka', sans-serif; color: #fff; font-size: 1.5rem; margin-bottom: 6px; }
+    .info-card-item {
+      display: flex; align-items: flex-start; gap: 12px;
+      padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,0.08);
+      font-size: 0.9rem; line-height: 1.6;
+    }
+    .info-card-item:last-child { border-bottom: none; }
+    .info-card-item strong { color: #fff; display: block; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 3px; }
+    .info-card-icon { flex-shrink: 0; margin-top: 2px; }
+
+    /* ---- MOBILE ---- */
+    @media (max-width: 767px) {
+      .enroll-section, .docs-section, .tour-section { padding: 56px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="La Belle Montessori home">
+      <img src="logo_raw.png" class="nav-logo-img" alt="La Belle Montessori">
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="admissions.html" class="active" aria-current="page">Admissions</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#tour" class="btn-tour">Schedule a Tour</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" role="menu">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="programs.html">Programs</a><a href="admissions.html">Admissions</a><a href="contact.html">Contact</a>
+    <a href="#tour" style="margin-top:8px;display:inline-flex;" class="btn-primary">Schedule a Tour</a>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<header class="page-hero" aria-label="Admissions at La Belle Montessori">
+  <div class="page-hero-eyebrow">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+    Admissions
+  </div>
+  <h1>Join the<br>La Belle Family</h1>
+  <p>We are a non-discriminatory school, open to families of all backgrounds. Enrollment starts with a conversation — reach out anytime.</p>
+  <div class="page-hero-wave" aria-hidden="true">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" preserveAspectRatio="none" width="100%" height="80" fill="#FFFDF7"><path d="M0,40 C180,80 360,0 540,40 C720,80 900,0 1080,40 C1260,80 1380,20 1440,40 L1440,80 L0,80 Z"/></svg>
+  </div>
+</header>
+
+<!-- ENROLLMENT STEPS -->
+<section class="enroll-section has-blob blob-gold" id="enroll" aria-labelledby="enroll-heading">
+  <div class="enroll-inner">
+    <div class="col-2" style="gap:72px;align-items:start;">
+      <div>
+        <p class="eyebrow">How to Enroll</p>
+        <h2 class="section-title mb-10" id="enroll-heading">
+          <span class="title-underline">Four Simple Steps</span>
+        </h2>
+        <div class="steps-list" role="list">
+          <div class="step-item" role="listitem">
+            <div class="step-number" aria-hidden="true">1</div>
+            <div class="step-content">
+              <h3>Schedule a Tour</h3>
+              <p>Fill out the tour request form below or call us at (425) 652-6597. We'll invite you to visit, meet Ruvini, and see the classrooms.</p>
+            </div>
+          </div>
+          <div class="step-item" role="listitem">
+            <div class="step-number" aria-hidden="true">2</div>
+            <div class="step-content">
+              <h3>Complete Registration</h3>
+              <p>Once you decide to enroll, complete the registration form. A one-time non-refundable registration fee of $150 per child reserves your child's place. Your spot is only secured upon receipt of this fee.</p>
+            </div>
+          </div>
+          <div class="step-item" role="listitem">
+            <div class="step-number" aria-hidden="true">3</div>
+            <div class="step-content">
+              <h3>Submit Required Documents</h3>
+              <p>Gather the required enrollment forms listed below. All documents must be submitted before your child's first day. Immunization records must be kept up to date throughout the year.</p>
+            </div>
+          </div>
+          <div class="step-item" role="listitem">
+            <div class="step-number" aria-hidden="true">4</div>
+            <div class="step-content">
+              <h3>Start Your Journey</h3>
+              <p>We'll walk you through drop-off routines, talk through your child's needs, and make sure the first day goes smoothly.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Info aside -->
+      <div>
+        <div class="info-card" role="complementary" aria-label="Enrollment information">
+          <p style="color:var(--gold-mid);font-size:0.8rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:6px;">Good to Know</p>
+          <h3>Enrollment Info</h3>
+          <div class="info-card-item">
+            <div class="info-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold-mid)" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg></div>
+            <div><strong>Hours of Operation</strong>Monday – Friday, 7:00 AM – 5:00 PM</div>
+          </div>
+          <div class="info-card-item">
+            <div class="info-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold-mid)" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <div><strong>Registration Fee</strong>$150 per child (one-time, non-refundable). Reserves your child's place.</div>
+          </div>
+          <div class="info-card-item">
+            <div class="info-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold-mid)" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div>
+            <div><strong>Non-Discrimination Policy</strong>We admit students of any race, color, national and ethnic origin to all rights, privileges, and programs.</div>
+          </div>
+          <div class="info-card-item">
+            <div class="info-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold-mid)" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+            <div><strong>Contact</strong>
+              <div style="margin-top:5px;"><span style="opacity:0.4;">—</span> <a href="mailto:labellemontessori@live.com" style="color:rgba(255,255,255,0.65);text-decoration:underline;">labellemontessori@live.com</a></div>
+              <div><span style="opacity:0.4;">—</span> <a href="tel:4256526597" style="color:rgba(255,255,255,0.65);text-decoration:underline;">(425) 652-6597</a></div>
+            </div>
+          </div>
+          <div class="info-card-item">
+            <div class="info-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold-mid)" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14,2 14,8 20,8"/></svg></div>
+            <div><strong>Withdrawal Notice</strong>A minimum of 30 days written notice is required prior to withdrawal.</div>
+          </div>
+        </div>
+
+        <!-- Tuition quick-ref -->
+        <div style="background:var(--gold-50);border-radius:20px;padding:28px;border:1px solid var(--border-light);margin-top:24px;">
+          <h3 style="font-family:Fredoka,sans-serif;font-size:1.1rem;color:var(--ink);margin-bottom:14px;">Quick Tuition Reference</h3>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.9rem;color:var(--ink-muted);padding-bottom:10px;border-bottom:1px solid var(--border-light);">
+              <span>Infant Full-Time</span><span style="font-weight:700;color:var(--ink);">$520/wk</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.9rem;color:var(--ink-muted);padding-bottom:10px;border-bottom:1px solid var(--border-light);">
+              <span>Ages 2+ Full-Time</span><span style="font-weight:700;color:var(--ink);">$500/wk</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.9rem;color:var(--ink-muted);padding-bottom:10px;border-bottom:1px solid var(--border-light);">
+              <span>Infant Part-Time (3 days)</span><span style="font-weight:700;color:var(--ink);">$470/wk</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.9rem;color:var(--ink-muted);">
+              <span>Ages 2+ Part-Time (3 days)</span><span style="font-weight:700;color:var(--ink);">$450/wk</span>
+            </div>
+          </div>
+          <a href="programs.html#tuition" class="card-link" style="margin-top:16px;display:inline-flex;">
+            View all rates
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-wave" aria-hidden="true" style="background:#FFFDF7;">
+  <svg viewBox="0 0 1440 64" preserveAspectRatio="none" width="100%" height="64" fill="#FBF8EC"><path d="M0,32 C240,64 480,0 720,32 C960,64 1200,0 1440,32 L1440,64 L0,64 Z"/></svg>
+</div>
+
+<!-- REQUIRED DOCUMENTS -->
+<section class="docs-section has-blob blob-blush" id="docs" aria-labelledby="docs-heading">
+  <div class="docs-inner">
+    <div class="text-center mb-12">
+      <p class="eyebrow">Before Your Child's First Day</p>
+      <h2 class="section-title" id="docs-heading">
+        <span class="title-underline title-underline-center">Required Documents</span>
+      </h2>
+      <p class="section-sub mt-8" style="max-width:540px;margin-left:auto;margin-right:auto;">
+        All forms must be completed and on file before enrollment is finalized. We'll walk you through each one — just ask.
+      </p>
+    </div>
+    <div class="docs-grid">
+      <div class="doc-card">
+        <div class="doc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C49A0A" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+        <div>
+          <h3>Registration Form</h3>
+          <p>Complete child and family information, emergency contacts, and acknowledgment of our policies.</p>
+        </div>
+      </div>
+      <div class="doc-card">
+        <div class="doc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C49A0A" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+        <div>
+          <h3>Fee &amp; Payment Plan</h3>
+          <p>A signed agreement covering tuition schedule, late fees, and withdrawal notice requirements.</p>
+        </div>
+      </div>
+      <div class="doc-card">
+        <div class="doc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C49A0A" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <div>
+          <h3>Immunization Certificate</h3>
+          <p>A complete Certification of Immunization is required before enrollment. Records must be kept current throughout the year.</p>
+        </div>
+      </div>
+      <div class="doc-card">
+        <div class="doc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C49A0A" stroke-width="2" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+        <div>
+          <h3>Emergency Medical Consent</h3>
+          <p>Written consent authorizing La Belle Montessori to arrange emergency medical care if needed.</p>
+        </div>
+      </div>
+      <div class="doc-card">
+        <div class="doc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C49A0A" stroke-width="2" aria-hidden="true"><path d="M3 2h18v20H3z"/><path d="M8 10h8M8 14h8M8 18h5"/></svg></div>
+        <div>
+          <h3>Food Allergy Form</h3>
+          <p>A written list of any food allergies, plus a physician's statement for life-threatening allergies.</p>
+        </div>
+      </div>
+      <div class="doc-card">
+        <div class="doc-icon" style="background:var(--blush-50);"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D68CA6" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div>
+        <div>
+          <h3>Custody Agreement <span style="font-size:0.72rem;color:var(--blush-dark);font-weight:700;">(If Applicable)</span></h3>
+          <p>If a court-ordered custody agreement is in place, a copy must be submitted at time of registration.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-wave" aria-hidden="true" style="background:#FBF8EC;">
+  <svg viewBox="0 0 1440 64" preserveAspectRatio="none" width="100%" height="64" fill="#FFFDF7"><path d="M0,40 C180,8 420,56 720,28 C1020,4 1260,52 1440,24 L1440,64 L0,64 Z"/></svg>
+</div>
+
+<!-- SCHEDULE A TOUR -->
+<section class="tour-section has-blob blob-sage" id="tour" aria-labelledby="tour-heading">
+  <div class="tour-inner">
+    <div class="col-2" style="gap:72px;align-items:start;">
+      <!-- Form -->
+      <div>
+        <p class="eyebrow">Book a Visit</p>
+        <h2 class="section-title mb-4" id="tour-heading">
+          <span class="title-underline">Schedule a Tour</span>
+        </h2>
+        <p class="section-sub mb-10">
+          Fill in your details below and we'll be in touch within one business day to confirm a time that works for your family.
+        </p>
+        <div class="tour-form-wrap">
+          <form id="tour-form" novalidate>
+            <div class="form-row two-col" style="margin-bottom:20px;">
+              <div class="form-group">
+                <label class="form-label" for="parent-name">Parent / Guardian Name <span class="req" aria-hidden="true">*</span></label>
+                <input class="form-input" type="text" id="parent-name" name="parent-name" autocomplete="name" placeholder="Your full name" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="child-name">Child's Name <span class="req" aria-hidden="true">*</span></label>
+                <input class="form-input" type="text" id="child-name" name="child-name" placeholder="Child's first name" required>
+              </div>
+            </div>
+            <div class="form-row two-col" style="margin-bottom:20px;">
+              <div class="form-group">
+                <label class="form-label" for="email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                <input class="form-input" type="email" id="email" name="email" autocomplete="email" placeholder="you@email.com" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="phone">Phone Number</label>
+                <input class="form-input" type="tel" id="phone" name="phone" autocomplete="tel" placeholder="(206) 555-0100">
+              </div>
+            </div>
+            <div class="form-row two-col" style="margin-bottom:20px;">
+              <div class="form-group">
+                <label class="form-label" for="child-age">Child's Age / Date of Birth <span class="req" aria-hidden="true">*</span></label>
+                <input class="form-input" type="text" id="child-age" name="child-age" placeholder="e.g. 2 years, or 03/15/2022" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="program-interest">Program of Interest <span class="req" aria-hidden="true">*</span></label>
+                <select class="form-input" id="program-interest" name="program-interest" required>
+                  <option value="" disabled selected>Select a program</option>
+                  <option value="infant">Infant (2 months – 2 years)</option>
+                  <option value="toddler">Toddler (18 months – 3 years)</option>
+                  <option value="primary">Primary (3 – 6 years)</option>
+                  <option value="unsure">Not sure yet</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row two-col" style="margin-bottom:20px;">
+              <div class="form-group">
+                <label class="form-label" for="preferred-date">Preferred Tour Date</label>
+                <input class="form-input" type="date" id="preferred-date" name="preferred-date">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="schedule-type">Schedule Type</label>
+                <select class="form-input" id="schedule-type" name="schedule-type">
+                  <option value="" disabled selected>Select schedule</option>
+                  <option value="full-time">Full-Time (5 days/week)</option>
+                  <option value="part-time">Part-Time (3 days/week)</option>
+                  <option value="drop-in">Drop-In</option>
+                  <option value="unsure">Not sure yet</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group" style="margin-bottom:28px;">
+              <label class="form-label" for="message">Questions or Additional Notes</label>
+              <textarea class="form-input" id="message" name="message" placeholder="Share anything that would help us prepare for your visit — questions, concerns, or anything about your child we should know…"></textarea>
+            </div>
+            <button type="submit" class="submit-btn" id="submit-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.06 6.06l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              Request a Tour
+            </button>
+          </form>
+          <div class="form-success" id="form-success" role="alert" aria-live="polite">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2" style="margin:0 auto 16px;" aria-hidden="true"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <h3 style="font-family:Fredoka,sans-serif;color:var(--ink);font-size:1.4rem;margin-bottom:8px;">Thank you!</h3>
+            <p style="color:var(--ink-muted);font-size:0.95rem;line-height:1.65;">We've received your tour request and will be in touch within one business day. We can't wait to meet your family!</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Why tour -->
+      <div style="padding-top:40px;">
+        <h3 style="font-family:Fredoka,sans-serif;font-size:1.6rem;color:var(--ink);margin-bottom:8px;">Why Visit in Person?</h3>
+        <p style="color:var(--ink-muted);line-height:1.8;margin-bottom:28px;">A website can tell you what we do — a visit shows you who we are. Come see the classrooms and watch how children move through the day.</p>
+
+        <div style="display:flex;flex-direction:column;gap:16px;">
+          <div style="display:flex;align-items:flex-start;gap:14px;">
+            <div class="feature-icon" style="flex-shrink:0;" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C49A0A" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/></svg>
+            </div>
+            <div>
+              <h4 style="font-family:Fredoka,sans-serif;font-size:1.05rem;color:var(--ink);margin-bottom:4px;">See the Environment</h4>
+              <p style="color:var(--ink-muted);font-size:0.9rem;line-height:1.65;">Tour the classrooms and see how the Montessori materials are arranged to invite exploration and independence.</p>
+            </div>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:14px;">
+            <div class="feature-icon blush-bg" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D68CA6" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+            </div>
+            <div>
+              <h4 style="font-family:Fredoka,sans-serif;font-size:1.05rem;color:var(--ink);margin-bottom:4px;">Meet Ruvini</h4>
+              <p style="color:var(--ink-muted);font-size:0.9rem;line-height:1.65;">Meet the person who will care for your child every day — her experience and approach speak for themselves.</p>
+            </div>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:14px;">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C49A0A" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3M12 17h.01"/></svg>
+            </div>
+            <div>
+              <h4 style="font-family:Fredoka,sans-serif;font-size:1.05rem;color:var(--ink);margin-bottom:4px;">Ask Your Questions</h4>
+              <p style="color:var(--ink-muted);font-size:0.9rem;line-height:1.65;">Bring any questions about routines, curriculum, or schedules. We're happy to talk through everything.</p>
+            </div>
+          </div>
+        </div>
+
+        <div style="background:var(--gold-50);border-radius:16px;padding:20px 24px;border-left:4px solid var(--gold);margin-top:32px;">
+          <p style="font-size:0.9rem;color:var(--ink-sub);line-height:1.7;margin:0;"><strong>Prefer to call?</strong><br>Reach Ruvini directly at <a href="tel:4256526597" style="color:var(--gold-dark);font-weight:700;">(425) 652-6597</a> or email <a href="mailto:labellemontessori@live.com" style="color:var(--gold-dark);font-weight:700;">labellemontessori@live.com</a>. We aim to respond within one business day.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-wave" aria-hidden="true" style="background:#FFFDF7;">
+  <svg viewBox="0 0 1440 64" preserveAspectRatio="none" width="100%" height="64" fill="#2C3A2E"><path d="M0,24 C300,56 600,12 960,36 C1200,52 1320,20 1440,38 L1440,64 L0,64 Z"/></svg>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" aria-label="La Belle Montessori home">
+          <img src="logo_raw.png" class="footer-logo-img" alt="La Belle Montessori">
+        </a>
+        <p>A Montessori home childcare in Factoria, Bellevue, serving families since 2011.</p>
+        <div class="footer-contact-item" style="margin-top:20px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>4544 130th Pl SE, Bellevue, WA 98006</span></div>
+        <div class="footer-contact-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.06 6.06l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg><a href="tel:4256526597">(425) 652-6597</a></div>
+        <div class="footer-contact-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:labellemontessori@live.com">labellemontessori@live.com</a></div>
+        <div class="footer-contact-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg><span>Mon–Fri &nbsp;7:00 AM – 5:00 PM</span></div>
+      </div>
+      <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="programs.html">Programs</a></li><li><a href="admissions.html">Admissions</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Programs</h4><ul><li><a href="programs.html#infant">Infant (6wk–2yr)</a></li><li><a href="programs.html#toddler">Toddler (18mo–3yr)</a></li><li><a href="programs.html#primary">Primary (3–6yr)</a></li><li><a href="programs.html#schedule">Daily Schedule</a></li><li><a href="programs.html#tuition">Tuition Rates</a></li></ul></div>
+      <div class="footer-col"><h4>Enroll</h4><ul><li><a href="#enroll">How to Enroll</a></li><li><a href="#docs">Required Docs</a></li><li><a href="#tour">Schedule a Tour</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 La Belle Montessori. All rights reserved.</p><p>Licensed by Washington State DCYF &nbsp;·&nbsp; Factoria, Bellevue, WA</p></div>
+  </div>
+</footer>
+
+<script>
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobile-menu');
+  hamburger.addEventListener('click', () => {
+    const open = mobileMenu.classList.toggle('open');
+    hamburger.classList.toggle('open', open);
+    hamburger.setAttribute('aria-expanded', open);
+  });
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => { navbar.classList.toggle('scrolled', window.scrollY > 20); }, { passive: true });
+
+  document.getElementById('tour-form').addEventListener('submit', async function(e) {
+    e.preventDefault();
+    const btn = document.getElementById('submit-btn');
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+    try {
+      const res = await fetch('https://formspree.io/f/mqevbbyd', {
+        method: 'POST',
+        body: new FormData(this),
+        headers: { 'Accept': 'application/json' }
+      });
+      if (res.ok) {
+        this.style.display = 'none';
+        document.getElementById('form-success').classList.add('visible');
+      } else {
+        btn.disabled = false;
+        btn.textContent = 'Request a Tour';
+        alert('Something went wrong — please try again or email us directly.');
+      }
+    } catch {
+      btn.disabled = false;
+      btn.textContent = 'Request a Tour';
+      alert('Something went wrong — please try again or email us directly.');
+    }
+  });
+  (function() {
+    if (!('IntersectionObserver' in window)) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var obs = new IntersectionObserver(function(entries) {
+      entries.forEach(function(e) {
+        if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -24px 0px' });
+    document.querySelectorAll('.stat-card,.program-card,.curriculum-card,.value-card,.doc-card,.feature-box,.contact-card,.faq-item,.step-item,.tuition-card,.info-card').forEach(function(el) {
+      if (el.getBoundingClientRect().top < window.innerHeight + 80) return;
+      el.classList.add('js-reveal');
+      obs.observe(el);
+    });
+  })();
+</script>
+</body>
+</html>
